@@ -1,0 +1,1 @@
+https://www.fortinet.com/resources/cyberglossary/internet-control-message-protocol-icmp#:~:text=Internet%20Control%20Message%20Protocol%20(ICMP)%20is%20used%20for%20reporting%20errors,come%20though%20as%20it%20should.
